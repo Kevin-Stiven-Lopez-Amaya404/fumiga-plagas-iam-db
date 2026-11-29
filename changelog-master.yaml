@@ -2,5 +2,6 @@
 # La carpeta iam/ conserva su nombre: Liquibase identifica cada changeset por su ruta, y así no se re-ejecuta en bases ya migradas.
 databaseChangeLog:
   - include: { file: iam/001-schema.sql, relativeToChangelogFile: true }
+  - include: { file: iam/002-user-admin.sql, relativeToChangelogFile: true }
   - include: { file: iam/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: iam/901-seed-dev-site-access.sql, relativeToChangelogFile: true }
