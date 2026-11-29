@@ -3,5 +3,6 @@
 databaseChangeLog:
   - include: { file: iam/001-schema.sql, relativeToChangelogFile: true }
   - include: { file: iam/002-user-admin.sql, relativeToChangelogFile: true }
+  - include: { file: iam/003-email-links.sql, relativeToChangelogFile: true }
   - include: { file: iam/900-seed-dev.sql, relativeToChangelogFile: true }
   - include: { file: iam/901-seed-dev-site-access.sql, relativeToChangelogFile: true }
